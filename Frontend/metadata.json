@@ -1,0 +1,6 @@
+{
+  "name": "Xcelerate",
+  "description": "Xcelerate - AI & Goal Driven Skill Learning Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
